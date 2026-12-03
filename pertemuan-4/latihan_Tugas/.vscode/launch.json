@@ -1,0 +1,43 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Main",
+            "request": "launch",
+            "mainClass": "inventaris.Main",
+            "projectName": ""
+        },
+        {
+            "type": "java",
+            "name": "Tugas 4 - Inventaris Barang JDBC",
+            "request": "launch",
+            "mainClass": "inventaris.Main",
+            "projectName": "T04_243040011",
+            "env": {
+                "PP2_DB_URL": "jdbc:mysql://localhost:3306/inventaris_243040011",
+                "PP2_DB_USER": "root",
+                "PP2_DB_PASSWORD": ""
+            }
+        },
+        {
+            "type": "java",
+            "name": "Tugas 3 - Inventaris Barang",
+            "request": "launch",
+            "mainClass": "inventaris.Main",
+            "projectName": "T03_243040011"
+        },
+        {
+            "type": "java",
+            "name": "Modul 11 - Demo JDBC",
+            "request": "launch",
+            "mainClass": "p11.Main",
+            "projectName": "pp2_p11_243040011",
+            "env": {
+                "PP2_DB_URL": "jdbc:mysql://localhost:3306/latihan_p11_243040011",
+                "PP2_DB_USER": "root",
+                "PP2_DB_PASSWORD": ""
+            }
+        }
+    ]
+}
