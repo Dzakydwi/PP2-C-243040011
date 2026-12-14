@@ -1,0 +1,65 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Main",
+            "request": "launch",
+            "mainClass": "inventaris.Main",
+            "projectName": "id.ac.unpas.pp2-T05_243040011"
+        },
+        {
+            "type": "java",
+            "name": "InventarisJdbcTest",
+            "request": "launch",
+            "mainClass": "inventaris.InventarisJdbcTest",
+            "projectName": "id.ac.unpas.pp2-T05_243040011"
+        },
+        {
+            "type": "java",
+            "name": "Run kelas Main",
+            "request": "launch",
+            "mainClass": "Main",
+            "env": {
+                "PP2_DB_URL": "jdbc:mysql://localhost:3306/latihan_p11_243040011",
+                "PP2_DB_USER": "root",
+                "PP2_DB_PASSWORD": ""
+            }
+        },
+        {
+            "type": "java",
+            "name": "Run tugas p12.Main",
+            "request": "launch",
+            "mainClass": "p12.Main",
+            "env": {
+                "PP2_DB_URL": "jdbc:mysql://localhost:3306/latihan_p11_243040011",
+                "PP2_DB_USER": "root",
+                "PP2_DB_PASSWORD": ""
+            }
+        },
+        {
+            "type": "java",
+            "name": "Tugas 5 - Inventaris GUI (Main)",
+            "request": "launch",
+            "mainClass": "inventaris.Main",
+            "projectName": "T05_243040011",
+            "env": {
+                "PP2_DB_URL": "jdbc:mysql://localhost:3306/inventaris_243040011",
+                "PP2_DB_USER": "root",
+                "PP2_DB_PASSWORD": ""
+            }
+        },
+        {
+            "type": "java",
+            "name": "Tugas 5 - Pengujian DAO (Test)",
+            "request": "launch",
+            "mainClass": "inventaris.InventarisJdbcTest",
+            "projectName": "T05_243040011",
+            "env": {
+                "PP2_DB_URL": "jdbc:mysql://localhost:3306/inventaris_243040011",
+                "PP2_DB_USER": "root",
+                "PP2_DB_PASSWORD": ""
+            }
+        }
+    ]
+}
